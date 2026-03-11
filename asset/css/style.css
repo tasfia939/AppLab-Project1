@@ -1,0 +1,45 @@
+:root{
+    --my_btn_primary: #2500f9;
+    --logo-color: #fcae61;
+    --logo-span-color: #242f51;
+}
+
+
+body{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    background-color: #fdfdfe;
+}
+h1, h2, h3, h4, h5, h6{
+    font-weight: 600;
+}
+
+p,a{
+    font-weight: 400;
+}
+.my_custom_btn{
+    background-color: var(--my_btn_primary) !important;
+    color: #fff;
+    padding: 13px 37px;
+    font-weight: 700;
+    border-radius: 100px;
+
+}
+
+.my_header_padding{
+    padding: 35px 0 10px 0;
+}
+
+.logo{
+    font-weight: 700;
+    font-size: 30px;
+    color: var(--logo-color);
+}
+
+.logo span{
+    color: var(--logo-span-color);
+}
+
+.nav_color{
+    color: var(--logo-span-color);
+}
